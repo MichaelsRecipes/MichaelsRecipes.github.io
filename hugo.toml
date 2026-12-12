@@ -6,6 +6,8 @@ enableGitInfo = false
 # Keep category names exactly as written (no automatic Title Case)
 capitalizeListTitles = false
 pluralizeListTitles = false
+# The annotated recipe template is for copying only and never published
+ignoreFiles = ['content/recipes/_template\.md$']
 
 [taxonomies]
   category = "categories"
