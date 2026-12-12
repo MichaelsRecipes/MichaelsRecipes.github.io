@@ -5,6 +5,8 @@
     {{- with partial "recipe-image.html" . }}
       {{- $thumb := .Fill "400x260 Center" }}
       <img src="{{ $thumb.RelPermalink }}" width="{{ $thumb.Width }}" height="{{ $thumb.Height }}" alt="" loading="lazy">
+    {{- else }}
+      {{ partial "recipe-illustration.html" (dict "page" . "class" "card-art") }}
     {{- end }}
     <span class="recipe-title">{{ .Title }}</span>
   </a>

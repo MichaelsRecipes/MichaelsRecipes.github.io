@@ -1,22 +1,17 @@
+/* Warm dark theme */
 :root {
-  --text: #2b2a28;
-  --muted: #6b6760;
-  --bg: #fdfcfa;
-  --card: #ffffff;
-  --line: #e7e3dc;
-  --accent: #b5532a;
-  --accent-soft: #f6e7df;
-}
-@media (prefers-color-scheme: dark) {
-  :root {
-    --text: #ece9e4;
-    --muted: #a7a29a;
-    --bg: #1c1b19;
-    --card: #262522;
-    --line: #3a3834;
-    --accent: #e48a5f;
-    --accent-soft: #3b2a22;
-  }
+  color-scheme: dark;
+  --text: #ece6dc;
+  --muted: #a39d93;
+  --bg: #1a1917;
+  --card: #24221f;
+  --card-hover: #2b2925;
+  --line: #36332e;
+  --accent: #e8956a;
+  --accent-strong: #f2ab85;
+  --accent-soft: #33271f;
+  --on-accent: #1a1917;
+  --heading: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
 }
 
 * { box-sizing: border-box; }
@@ -27,6 +22,9 @@ body {
   background: var(--bg);
 }
 a { color: var(--accent); }
+a:hover { color: var(--accent-strong); }
+h1, h2, .site-title { font-family: var(--heading); letter-spacing: .01em; }
+::selection { background: var(--accent); color: var(--on-accent); }
 main { max-width: 1000px; margin: 0 auto; padding: 1rem 1.25rem 3rem; }
 
 .site-header {
@@ -52,8 +50,8 @@ h1 { font-size: 1.9rem; line-height: 1.2; margin: 1.5rem 0 1rem; }
 }
 .filter-btn span { color: var(--muted); font-size: .85em; margin-left: .2rem; }
 .filter-btn:hover { border-color: var(--accent); }
-.filter-btn.active { background: var(--accent); border-color: var(--accent); color: #fff; }
-.filter-btn.active span { color: #fff; opacity: .85; }
+.filter-btn.active { background: var(--accent); border-color: var(--accent); color: var(--on-accent); font-weight: 600; }
+.filter-btn.active span { color: var(--on-accent); opacity: .75; }
 
 /* Recipe grid */
 .recipe-grid {
@@ -62,7 +60,10 @@ h1 { font-size: 1.9rem; line-height: 1.2; margin: 1.5rem 0 1rem; }
 }
 .recipe-card {
   background: var(--card); border: 1px solid var(--line); border-radius: 10px; overflow: hidden;
+  transition: transform .15s ease, background-color .15s ease, border-color .15s ease;
 }
+.recipe-card:hover { transform: translateY(-2px); background: var(--card-hover); border-color: #4a453e; }
+.recipe-card:hover .recipe-title { color: var(--accent-strong); }
 .recipe-card[hidden] { display: none; }
 .recipe-card a { display: block; text-decoration: none; color: var(--text); }
 .recipe-card img { display: block; width: 100%; height: auto; aspect-ratio: 400 / 260; object-fit: cover; }
@@ -92,8 +93,12 @@ h1 { font-size: 1.9rem; line-height: 1.2; margin: 1.5rem 0 1rem; }
 .page li { margin: .5rem 0; }
 
 @media print {
+  :root {
+    color-scheme: light;
+    --text: #000; --muted: #555; --bg: #fff; --card: #fff; --line: #ccc;
+    --accent: #000; --accent-soft: #f2f2f2;
+  }
   .site-header nav, .site-footer, .filter { display: none; }
-  body { background: #fff; color: #000; }
 }
 
 /* Recipe websites table */
@@ -118,3 +123,7 @@ table.websites { width: 100%; border-collapse: collapse; font-size: .95rem; back
   .websites td { display: block; border: 0; padding: .15rem .9rem; }
   .site-lang { color: var(--muted); font-size: .85rem; }
 }
+
+/* Drawn illustrations for recipes without a photo */
+.card-art { display: block; width: 100%; height: auto; aspect-ratio: 400 / 260; }
+.recipe-art { display: block; width: 100%; height: auto; max-height: 280px; border-radius: 10px; margin: .5rem 0 1rem; }

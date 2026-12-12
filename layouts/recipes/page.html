@@ -11,6 +11,8 @@
   {{- with partial "recipe-image.html" . }}
     {{- $img := .Fit "900x900" }}
     <img class="recipe-image" src="{{ $img.RelPermalink }}" width="{{ $img.Width }}" height="{{ $img.Height }}" alt="{{ $.Title }}">
+  {{- else }}
+    {{ partial "recipe-illustration.html" (dict "page" . "class" "recipe-art") }}
   {{- end }}
 
   <dl class="recipe-facts">
