@@ -1,0 +1,9 @@
+/public/
+/resources/_gen/
+.hugo_build.lock
+
+# Raw backup of the old Drupal site: contains passwords, never publish
+/drupal-backup/
+
+# Editor settings (PyCharm)
+/.idea/

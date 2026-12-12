@@ -1,0 +1,14 @@
+{{- $cats := slice -}}
+{{- range .Params.categories }}{{ $cats = $cats | append (urlize .) }}{{ end -}}
+<li class="recipe-card" data-categories="{{ delimit $cats " " }}">
+  <a href="{{ .RelPermalink }}">
+    {{- with partial "recipe-image.html" . }}
+      {{- $thumb := .Fill "400x260 Center" }}
+      <img src="{{ $thumb.RelPermalink }}" width="{{ $thumb.Width }}" height="{{ $thumb.Height }}" alt="" loading="lazy">
+    {{- end }}
+    <span class="recipe-title">{{ .Title }}</span>
+  </a>
+  {{- with .Params.categories }}
+  <span class="recipe-cats">{{ delimit . ", " }}</span>
+  {{- end }}
+</li>

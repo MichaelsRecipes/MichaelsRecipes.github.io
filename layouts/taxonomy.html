@@ -1,0 +1,8 @@
+{{ define "main" }}
+<h1>{{ .Title }}</h1>
+<ul class="category-list">
+  {{- range .Data.Terms.Alphabetical }}
+  <li><a href="{{ "" | relURL }}?category={{ .Page.Title | urlize }}">{{ .Page.Title }}</a> <span>{{ .Count }}</span></li>
+  {{- end }}
+</ul>
+{{ end }}

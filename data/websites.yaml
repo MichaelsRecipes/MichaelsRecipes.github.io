@@ -1,0 +1,76 @@
+# Recipe websites shown on the "Recipe websites" page.
+# Add an entry with name, link, language and (optionally) description.
+
+- name: "Chefkoch"
+  link: "http://www.chefkoch.de/"
+  language: "German"
+  description: "Extensive recipe website in German."
+
+- name: "Kochbar"
+  link: "http://www.kochbar.de/"
+  language: "German"
+
+- name: "Pear-Creme Cake"
+  link: "https://www.chefkoch.de/rezepte/491841143467451/Birnen-Creme-Kuchen.html"
+  language: "German"
+  description: "My favorite cake at the moment (2018). Any it's surprisingly easy to prepare."
+
+- name: "Sunken Apple Cake (Versunkener Apfelkuchen)"
+  link: "https://www.chefkoch.de/rezepte/1453131250247454/Versunkener-Apfelkuchen.html"
+  language: "German"
+  description: "Jona's Birthday cake, super-delicious and easy to prepare"
+
+- name: "Cake with red fruits and coconut milk"
+  link: "https://odelices.ouest-france.fr/recette/cake-aux-fruits-rouges-et-lait-de-coco-r1785/"
+  language: "French"
+  description: "From our 3rd floor neighbor at 3 rue de l'Ourcq."
+
+- name: "Marmiton"
+  link: "http://www.marmiton.org/"
+  language: "French"
+  description: "Very extensive French recipe website. Contains a lot of variations of the same dish."
+
+- name: "All about Gin - 2. cocktail class with Elayne"
+  link: "https://www.dropbox.com/s/19d745u05y8ek57/Cocktail_2.pdf?dl=0"
+  language: "English"
+  description: "PDF of the workshop notes. Attended with Oriol."
+
+- name: "April Wachtel website"
+  link: "http://www.aprilwachtel.com/cocktails/"
+  language: "English"
+  description: "Our first cocktail class was thaught by April Wachtel at Astor Center and we had a blast ... ."
+
+- name: "Cocktail Concoctions"
+  link: "http://www.seriouseats.com/recipes/cocktail_concoctions/"
+  language: "English"
+  description: "Cocktail recipes every Friday for your weekend enjoyment."
+
+- name: "DIY 1. cocktail class with April"
+  link: "https://www.dropbox.com/s/m3isoacl5efz1mc/Cocktail_1.pdf?dl=0"
+  language: "English"
+  description: "PDF of the workshop notes. Attended the class with Ferran and Oriol."
+
+- name: "Duff on the Rocks Cocktails"
+  link: "http://dukeontherocks.com/cocktails.htm"
+  language: "English"
+  description: "This is the website of the gin class teacher to which Oriol and I went at Astor Center."
+
+- name: "Martha Stewart Food"
+  link: "http://www.marthastewart.com/food"
+  language: "English"
+  description: "I found some good recipes for typical American dishes on this site (e.g., pumpkin pie, turkey, ... )."
+
+- name: "New York Times - Christmas recipes"
+  link: "http://cooking.nytimes.com/christmas"
+  language: "English"
+  description: "Collection of recipes all around the Holidays, including some nice holiday punches and cocktails."
+
+- name: "Post Prohibition cocktails"
+  link: "http://postprohibition.com/category/diy/"
+  language: "English"
+  description: "Recipes, infusions and reads about post prohibition liquors."
+
+- name: "Syrops and Infusions - 3. cocktail class with April"
+  link: "https://www.dropbox.com/s/d9lwsl4atktp0tn/Cocktail_3.pdf?dl=0"
+  language: "English"
+  description: "PDF of the workshop notes. Attended with Oriol."

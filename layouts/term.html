@@ -1,0 +1,6 @@
+{{ define "main" }}
+<h1>{{ .Title }}</h1>
+<ul class="recipe-grid">
+  {{- range .Pages.ByTitle }}{{ partial "recipe-card.html" . }}{{ end }}
+</ul>
+{{ end }}

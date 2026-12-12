@@ -1,0 +1,17 @@
+# Category hierarchy from the old Drupal site (vocabulary "Type of Dish").
+# Controls the order and grouping of the filter buttons on the home page.
+- name: "Appetizer"
+  children:
+    - "Appetizer with Meat"
+    - "Vegetarian Appetizer"
+- name: "Main Course"
+  children:
+    - "Main Course with Meat"
+    - "Vegetarian Main Course"
+- name: "Dessert"
+- name: "Drink"
+  children:
+    - "Cocktail"
+- name: "Salad"
+- name: "Soup"
+- name: "Other"

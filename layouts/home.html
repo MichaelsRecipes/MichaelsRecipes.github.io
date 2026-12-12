@@ -1,0 +1,50 @@
+{{ define "main" }}
+{{- $recipes := (where site.RegularPages "Section" "recipes").ByTitle -}}
+{{- $terms := site.Taxonomies.categories -}}
+<h1>All recipes</h1>
+
+{{- with $terms }}
+<div class="filter" role="group" aria-label="Filter by category">
+  <div class="filter-group">
+    {{ partial "filter-button.html" (dict "slug" "" "title" "All" "count" (len $recipes) "active" true) }}
+  </div>
+  {{- $listed := slice }}
+  {{- /* Main categories followed by their subcategories, in the order of data/categories.yaml */}}
+  {{- range site.Data.categories }}
+    {{- $slug := urlize .name }}
+    {{- $main := index $terms (lower .name) }}
+    {{- if $main }}
+    {{- $listed = $listed | append $slug }}
+  <div class="filter-group">
+    {{ partial "filter-button.html" (dict "slug" $slug "title" .name "count" (len $main)) }}
+    {{- range .children }}
+      {{- $name := . }}
+      {{- $cslug := urlize $name }}
+      {{- with index $terms (lower $name) }}
+        {{- $listed = $listed | append $cslug }}
+    {{ partial "filter-button.html" (dict "slug" $cslug "title" $name "count" (len .) "sub" true) }}
+      {{- end }}
+    {{- end }}
+  </div>
+    {{- end }}
+  {{- end }}
+  {{- /* Categories that are not in data/categories.yaml */}}
+  {{- $others := slice }}
+  {{- range $terms.Alphabetical }}{{ if not (in $listed (urlize .Page.Title)) }}{{ $others = $others | append . }}{{ end }}{{ end }}
+  {{- with $others }}
+  <div class="filter-group">
+    {{- range . }}
+    {{ partial "filter-button.html" (dict "slug" (urlize .Page.Title) "title" .Page.Title "count" .Count) }}
+    {{- end }}
+  </div>
+  {{- end }}
+</div>
+{{- end }}
+
+<ul class="recipe-grid" id="recipes">
+  {{- range $recipes }}{{ partial "recipe-card.html" . }}{{ end }}
+</ul>
+<p class="empty" id="no-results" hidden>No recipes in this category.</p>
+
+<script src="{{ "js/filter.js" | relURL }}"></script>
+{{ end }}

@@ -1,0 +1,10 @@
+{{- /* Returns the photo named in the recipe's "image" field, looked up in assets/images/.
+       Stops the build with a clear message if the file is missing, so a typo is noticed. */ -}}
+{{- $img := "" -}}
+{{- with .Params.image -}}
+  {{- $img = resources.Get (printf "images/%s" .) -}}
+  {{- if not $img -}}
+    {{- errorf "Recipe %q names image %q, but assets/images/%s does not exist" $.File.Path . . -}}
+  {{- end -}}
+{{- end -}}
+{{- return $img -}}

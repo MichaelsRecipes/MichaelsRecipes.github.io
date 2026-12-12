@@ -1,0 +1,42 @@
+{{ define "main" }}
+<article class="recipe">
+  <h1>{{ .Title }}</h1>
+
+  {{- with .Params.categories }}
+  <p class="recipe-cats">
+    {{- range $i, $c := . }}{{ if $i }}, {{ end }}<a href="{{ "" | relURL }}?category={{ urlize $c }}">{{ $c }}</a>{{ end -}}
+  </p>
+  {{- end }}
+
+  {{- with partial "recipe-image.html" . }}
+    {{- $img := .Fit "900x900" }}
+    <img class="recipe-image" src="{{ $img.RelPermalink }}" width="{{ $img.Width }}" height="{{ $img.Height }}" alt="{{ $.Title }}">
+  {{- end }}
+
+  <dl class="recipe-facts">
+    {{- with .Params.serves }}<div><dt>Serves</dt><dd>{{ . }}</dd></div>{{ end }}
+    {{- with .Params.time }}<div><dt>Time</dt><dd>{{ . }}</dd></div>{{ end }}
+    {{- with .Params.origin }}<div><dt>From</dt><dd>{{ . }}</dd></div>{{ end }}
+  </dl>
+
+  {{- with .Params.ingredients }}
+  <section class="ingredients">
+    <h2>Ingredients</h2>
+    <ul>{{ range . }}{{ with . }}<li>{{ . | markdownify }}</li>{{ end }}{{ end }}</ul>
+  </section>
+  {{- end }}
+
+  <section class="recipe-body">
+    {{ .Content }}
+  </section>
+
+  {{- with .Params.link }}
+  <p class="recipe-link">More on the web: <a href="{{ . }}">{{ . }}</a></p>
+  {{- end }}
+
+  <p class="recipe-meta">
+    {{- with .Params.author }}Added by {{ . }}{{ end }}
+    {{- if not .Date.IsZero }}{{ if .Params.author }} · {{ end }}{{ .Date | time.Format ":date_long" }}{{ end -}}
+  </p>
+</article>
+{{ end }}

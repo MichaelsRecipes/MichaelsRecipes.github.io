@@ -1,0 +1,21 @@
+# Site settings. baseURL is replaced automatically when GitHub Pages builds the site.
+baseURL = "https://example.github.io/recipes/"
+languageCode = "en"
+title = "Recipes"
+enableGitInfo = false
+# Keep category names exactly as written (no automatic Title Case)
+capitalizeListTitles = false
+pluralizeListTitles = false
+
+[taxonomies]
+  category = "categories"
+  tag = "tags"
+
+[params]
+  description = "A collection of recipes."
+
+[markup.goldmark.renderer]
+  unsafe = false
+
+[outputs]
+  home = ["HTML"]
