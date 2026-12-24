@@ -7,6 +7,8 @@ categories: ["Main Course", "Vegetarian Main Course"]
 serves: 12
 time: "30 min, requires 1 day for the dough to grow"
 origin: "Silly Einenkel"
+image: "sourdough-bread.jpg"
+
 ingredients:
   - "500 gr whole-grain rye flour"
   - "1 kg whole-grain rye, oat or spelt flour"

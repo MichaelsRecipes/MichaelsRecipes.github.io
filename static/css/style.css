@@ -80,6 +80,7 @@ h1 { font-size: 1.9rem; line-height: 1.2; margin: 1.5rem 0 1rem; }
 /* Single recipe */
 .recipe { max-width: 720px; margin: 0 auto; }
 .recipe-image { width: 100%; height: auto; border-radius: 10px; margin: .5rem 0 1rem; }
+.image-credit { color: var(--muted); font-size: .8rem; margin: -.6rem 0 1rem; }
 .recipe-facts { display: flex; flex-wrap: wrap; gap: .75rem; margin: 1rem 0; }
 .recipe-facts div { background: var(--accent-soft); border-radius: 8px; padding: .45rem .8rem; }
 .recipe-facts dt { font-size: .78rem; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); }

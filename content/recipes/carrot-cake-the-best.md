@@ -7,6 +7,12 @@ categories: ["Dessert"]
 serves: 4
 time: "30 min"
 origin: "internet"
+image: "carrot-cake-the-best.jpg"
+image_credit:
+  author: "Famartin"
+  source: "https://commons.wikimedia.org/wiki/File:2021-11-26_15_10_20_A_large_slice_of_carrot_cake_in_the_Dulles_section_of_Sterling,_Loudoun_County,_Virginia.jpg"
+  license: "CC BY-SA 4.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/4.0"
 ingredients:
   - "2 eggs"
   - "200 gr of fine sugar or powdered sugar"

@@ -7,6 +7,12 @@ categories: ["Dessert"]
 serves: 8
 time: "50 min"
 origin: "from Louis' school"
+image: "galette-de-rois.jpg"
+image_credit:
+  author: "Dllu"
+  source: "https://commons.wikimedia.org/wiki/File:Galette_des_rois_dllu.jpg"
+  license: "CC BY 4.0"
+  license_url: "https://creativecommons.org/licenses/by/4.0"
 ingredients:
   - "2 flaky pastry (pates feuilletees)"
   - "100 gr sugar"

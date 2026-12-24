@@ -7,6 +7,12 @@ categories: ["Drink", "Cocktail"]
 serves: 1
 time: "5 min"
 origin: "April Wachtel DIY home bar"
+image: "mint-julep-1790-1800.jpg"
+image_credit:
+  author: "Erich Wagner"
+  source: "https://commons.wikimedia.org/wiki/File:Mint_Julep2.jpg"
+  license: "CC BY-SA 4.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/4.0"
 ingredients:
   - "2.5 oz Bourbon, Cognac, or Rye"
   - "0.5 oz Simple Syrup or 2 teaspoons sugar"

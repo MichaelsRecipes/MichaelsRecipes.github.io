@@ -7,6 +7,12 @@ categories: ["Main Course", "Main Course with Meat"]
 serves: 4
 time: "2-4 h"
 origin: "Maulbronn"
+image: "swabian-pasta-squares-schwaebische-maultaschen.jpg"
+image_credit:
+  author: "Benreis"
+  source: "https://commons.wikimedia.org/wiki/File:Maultaschen_Kuckuck_Fellbach.jpg"
+  license: "CC BY-SA 4.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/4.0"
 ingredients:
   - "Pasta dough"
   - "200 g minced meat (original version: 50% beef, 50% pork, but can be configured as wished)"

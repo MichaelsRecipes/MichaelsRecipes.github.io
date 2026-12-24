@@ -7,6 +7,12 @@ categories: ["Drink", "Cocktail"]
 serves: 1
 time: "5 min"
 origin: "April Wachtel DIY home bar"
+image: "manhattan-1870-1880.jpg"
+image_credit:
+  author: "Graeme Maclean"
+  source: "https://commons.wikimedia.org/wiki/File:A_Manhattan.jpg"
+  license: "CC BY 2.0"
+  license_url: "https://creativecommons.org/licenses/by/2.0"
 ingredients:
   - "2 oz Rye or Bourbon"
   - "1 oz Italian Sweet Vermouth"

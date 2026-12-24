@@ -7,6 +7,12 @@ categories: ["Drink", "Cocktail"]
 serves: 1
 time: "5 min"
 origin: "April Wachtel DIY home bar"
+image: "old-fashioned-1800-1810.jpg"
+image_credit:
+  author: "Erich Wagner"
+  source: "https://commons.wikimedia.org/wiki/File:Whiskey_Old_Fashioned.jpg"
+  license: "CC BY-SA 4.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/4.0"
 ingredients:
   - "2 oz Rye or Bourbon"
   - "3 Dashes Angostura Bitters"

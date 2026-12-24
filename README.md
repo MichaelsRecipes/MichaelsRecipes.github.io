@@ -31,6 +31,7 @@ The header at the top of the file holds the recipe details:
 | `time`        | Preparation time, e.g. `"45 min"`                      |
 | `origin`      | Shown as "From": where or from whom you learned the recipe |
 | `image`       | File name of the photo in `assets/images/`             |
+| `image_credit` | Only for photos by others: `author`, `source`, `license`, `license_url`, shown under the photo |
 | `ingredients` | List of ingredients                                    |
 | `draft`       | `true` hides the recipe from the published site        |
 

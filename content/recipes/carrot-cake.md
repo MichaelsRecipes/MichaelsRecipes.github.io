@@ -6,6 +6,12 @@ author: "Jakob"
 categories: ["Dessert"]
 serves: 12
 time: "90 min"
+image: "carrot-cake.jpg"
+image_credit:
+  author: "Choi Kwang-mo"
+  source: "https://commons.wikimedia.org/wiki/File:2020-08-16_things_places_in_south_korea_IMG_0119.jpg"
+  license: "CC0"
+  license_url: "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
 ingredients:
   - "4 eggs"
   - "300 g granulated white sugar"

@@ -51,6 +51,12 @@ origin: "Grandmother's recipe book"
 # here, e.g. "apple-strudel.jpg". Any size is fine; the site shrinks it.
 # Without a photo, delete this line or leave it empty: image: ""
 image: ""
+# Only for a photo that is not your own: credit it by adding these lines.
+# image_credit:
+#   author: "Jane Doe"
+#   source: "https://commons.wikimedia.org/wiki/File:Example.jpg"
+#   license: "CC BY-SA 4.0"
+#   license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
 
 # Ingredients: one per line, each starting with "  - " and in quotes.
 # *italic* and **bold** work here too.

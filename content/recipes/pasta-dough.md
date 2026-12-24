@@ -7,6 +7,12 @@ categories: ["Main Course"]
 serves: 4
 time: "20 min"
 origin: "Luise Haarer"
+image: "pasta-dough.jpg"
+image_credit:
+  author: "cyclonebill"
+  source: "https://commons.wikimedia.org/wiki/File:Flickr_-_cyclonebill_-_Pastadej.jpg"
+  license: "CC BY-SA 2.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/2.0"
 ingredients:
   - "2 eggs"
   - "250 g flour"

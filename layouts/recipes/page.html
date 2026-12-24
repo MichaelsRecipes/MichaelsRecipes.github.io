@@ -11,6 +11,9 @@
   {{- with partial "recipe-image.html" . }}
     {{- $img := .Fit "900x900" }}
     <img class="recipe-image" src="{{ $img.RelPermalink }}" width="{{ $img.Width }}" height="{{ $img.Height }}" alt="{{ $.Title }}">
+    {{- with $.Params.image_credit }}
+    <p class="image-credit">Photo: <a href="{{ .source }}">{{ .author }}</a>, <a href="{{ .license_url }}">{{ .license }}</a> (resized, cropped)</p>
+    {{- end }}
   {{- else }}
     {{ partial "recipe-illustration.html" (dict "page" . "class" "recipe-art") }}
   {{- end }}

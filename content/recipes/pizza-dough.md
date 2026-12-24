@@ -50,7 +50,12 @@ origin: "Mutti"
 # Photo (optional): put the picture in assets/images/ and write its file name
 # here, e.g. "apple-strudel.jpg". Any size is fine; the site shrinks it.
 # Without a photo, delete this line or leave it empty: image: ""
-image: ""
+image: "pizza-dough.jpg"
+image_credit:
+  author: "Tim Patterson"
+  source: "https://www.flickr.com/photos/72248790@N00/374145586"
+  license: "CC BY-SA 2.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/2.0/"
 
 # Ingredients: one per line, each starting with "  - " and in quotes.
 # *italic* and **bold** work here too.

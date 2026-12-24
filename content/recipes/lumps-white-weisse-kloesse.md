@@ -7,6 +7,12 @@ categories: ["Main Course", "Vegetarian Main Course"]
 serves: 4
 time: "30 min"
 origin: "my mother"
+image: "lumps-white-weisse-kloesse.jpg"
+image_credit:
+  author: "Afrank99"
+  source: "https://commons.wikimedia.org/wiki/File:Knoedeltopf.jpg"
+  license: "CC BY-SA 2.5"
+  license_url: "https://creativecommons.org/licenses/by-sa/2.5"
 ingredients:
   - "Potatoes"
   - "Salt"
